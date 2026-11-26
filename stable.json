@@ -1,44 +1,23 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.1.111",
-  "releasedAt": "2026-11-20T12:11:12.782Z",
-  "notes": "- User guide: what office tools tell you through Nib, and the Notices through Nib switch",
+  "version": "0.1.26112614",
+  "releasedAt": "2026-11-26T09:23:53.895Z",
+  "notes": "- Release notes: no stop when the last release's tag is not in this clone\r\n- Calendar expansion test allows for a busy CPU\r\n- Share-paths speed test allows for a busy CPU\r\n- Hub setup build finds electron-builder's NSIS where it really is\r\n- Webinar stream: a stopped stream stays stopped\r\n- Requests through the gateway fail when the connection closes, never hang\r\n- Hub stops cleanly while apps reconnect; tests run on Windows\r\n- Show screen reaches watchers with no microphone; clearer transmittal mark; Drawer form fits; docs\r\n- Hold for calls and meetings; Show screen without voice or camera\r\n- Bots never read as people; the office's bots on Desk → Bots\r\n- Clear the Windows caption buttons, Help me stands out, full share paths open, delivery marks, Drawer fixes\r\n- toolleave: keep the Control room pointer on one line (control-room-pointers test)\r\n- Nib keys for office tools: Project Opener reaches people through Nib and reads leave\r\n- User guide: what office tools tell you through Nib, and the Notices through Nib switch\r\n- Tool notices: any office tool tells people through Nib with one call\r\n- App update test: answer the setup's message with OK, so reopening the app is checked too\r\n- Docs: updates on any network, calm reconnects, the new e2e scripts\r\n- E2E: reopening the phone app (quick trip, long outage, WebView recreated)\r\n- E2E: updates through the gateway when GitHub is unreachable (phone and desktop)\r\n- Windows app update: show what to do even when the update runs silently\r\n- Hindi and Tamil for the update help and the reconnect notice\r\n- Hub test: the update mirror through the gateway, feed and ranged build\r\n- Reopening the app is calm: no Connecting banner for a quick reconnect\r\n- Windows app update: ask for administrator rights when the version on this PC was installed for all users\r\n- Hub session: try the gateway first when asked, and retry now on demand\r\n- Phone updates on any network: the hub through the gateway, native feeds, a second mirror\r\n- Desktop updater: the hub through the gateway and a second mirror\r\n- Updates: ask every source at once and fall back between download routes\r\n- App update test: update without administrator rights, over an all-users install and over an app running as administrator\r\n- App update test: find the install folder from the uninstaller's path",
   "assets": [
     {
-      "platform": "mac-arm64",
-      "file": "DexterityConnect-0.1.111-mac-arm64.dmg",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.111/DexterityConnect-0.1.111-mac-arm64.dmg",
-      "size": 152957207,
-      "sha512": "NrqQ6Zi9mpIWrHjyRYwD/Mb+1dd5G0nK180nIw8cGLg+NUYNhgmc0zt2oxeMlt+knkxZRraKdUzxUsn5T6RX9A=="
-    },
-    {
-      "platform": "mac-x64",
-      "file": "DexterityConnect-0.1.111-mac-x64.dmg",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.111/DexterityConnect-0.1.111-mac-x64.dmg",
-      "size": 157039983,
-      "sha512": "B0D8mB5s9LiuBHuy6pu0gvHvS+2TYQoYmD9gA7UYX2jmgtoGRrdMxXcUIYvA7/CGuLd2b5ZqQrE1kVzDvopRKA=="
-    },
-    {
-      "platform": "android",
-      "file": "DexterityConnect-0.1.111.apk",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.111/DexterityConnect-0.1.111.apk",
-      "size": 7429997,
-      "sha512": "WFRzvP7WnGEui7q4StXhfGeXZRIUfBhIduk4IJ4pnYHsBtuBbCTDpJk/KO1YhjtayV28xClWnt/vqzM7m4lG8A=="
-    },
-    {
       "platform": "win-x64",
-      "file": "DexterityConnect-Setup-0.1.111.exe",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.111/DexterityConnect-Setup-0.1.111.exe",
-      "size": 131462251,
-      "sha512": "e40JAxoZCd91gCPBr2RZzKx9oO15CNQAMXoL1LAZok5nJ6/PRM22hO4M3Qpv8++L+z+twdCo78nWIaASesQBSQ=="
+      "file": "DexterityConnect-Setup-0.1.26112614.exe",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26112614/DexterityConnect-Setup-0.1.26112614.exe",
+      "size": 131468149,
+      "sha512": "My+6KlyM1RROeY/UbxdGbKiZ/J6H+6ycAKTn+sJ+AzTghaJNFQLuRS3cQOTQKgee+7iN8fG4VfPHYhITWrrGQg=="
     },
     {
       "platform": "hub-win-x64",
-      "file": "DexterityConnectHub-Setup-0.1.111.exe",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.111/DexterityConnectHub-Setup-0.1.111.exe",
-      "size": 36473183,
-      "sha512": "DCET84lf0WON+Anm7WM8/1RDXkdTsJOIG1YK+BQHTo32MRk/8ATnTTKMssl/cArkV5LPAq+t6ENeJv3trQTabA=="
+      "file": "DexterityConnectHub-Setup-0.1.26112614.exe",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26112614/DexterityConnectHub-Setup-0.1.26112614.exe",
+      "size": 40542421,
+      "sha512": "j3T+iih/6jqthS3oAM4gjHnoM/7zTgqPgqVPcRLxvMLr57206+1zYIEfgp7wyABEnNWzJFJaKZ9xaSP61xTEKw=="
     }
   ]
 }
