@@ -1,30 +1,30 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.1.26120416",
-  "releasedAt": "2026-12-04T11:02:37.167Z",
-  "notes": "- Send to Dexterity Connect from Explorer (#30)\r\n- Help desk: no wrapped refs, times or counts; stamps clear of dates (#29)\r\n- Waiting on: questions tracked until someone answers (#28)\r\n- Nib's first week: one card a working day for everyone switching to Connect (#27)\r\n- Elevated control: full screen works (the app allows its own full-screen requests) (#26)\r\n- Relay test: start the mediasoup worker before the first timed request (#25)\r\n- Deploy-Gateway: a wrangler warning no longer ends the script (#24)\r\n- Webinar stream: stopping ends ffmpeg on Windows, even behind a launcher (#21)\r\n- Stream test: wait for the RTMP listener to count frames before stopping (#23)\r\n- App fonts: Chakra Petch, IBM Plex Sans, Martian Mono (#22)\r\n- Elevated control: the notice always goes on Stop; one monitor or all of them (#19)\r\n- IT Support service installed with the app; long forms side by side (#18)\r\n- Model choosers: the speech chooser and the office model, laid out to compare (#17)\r\n- Captions and live chapters, on each person's own PC (#16)\r\n- Release script: probing Java no longer stops it (#15)\r\n- Meetings written down on the office's PCs: AI minutes, Decision DNA, follow-ups, Office memory (#14)\r\n- Release script: usage comment names the Q: output folder (#13)\r\n- Release script: find the Android SDK and a JDK 21 itself, so every release has the APK; output on Q: (#12)\r\n- Remote support stage B: elevated control through the IT Support service (off by default) (#11)\r\n- Remote support stage A: unattended access, privacy screen, clipboard, dropped folders, reconnect (all off by default) (#10)\r\n- Delete your own message from where you see it; Hold only on a hub that knows it\r\n- Release notes: no stop when the last release's tag is not in this clone\r\n- Calendar expansion test allows for a busy CPU\r\n- Share-paths speed test allows for a busy CPU\r\n- Hub setup build finds electron-builder's NSIS where it really is\r\n- Webinar stream: a stopped stream stays stopped\r\n- Requests through the gateway fail when the connection closes, never hang\r\n- Hub stops cleanly while apps reconnect; tests run on Windows\r\n- Show screen reaches watchers with no microphone; clearer transmittal mark; Drawer form fits; docs\r\n- Hold for calls and meetings; Show screen without voice or camera",
+  "version": "0.1.26120417",
+  "releasedAt": "2026-12-04T11:36:37.389Z",
+  "notes": "- Reply from a Windows message notification, and Mark read (#33)\r\n- Invite a guest from a Space: its creator or moderators, when the office allows it (#32)\r\n- Send to Dexterity Connect from Explorer (#30)\r\n- Help desk: no wrapped refs, times or counts; stamps clear of dates (#29)\r\n- Waiting on: questions tracked until someone answers (#28)\r\n- Nib's first week: one card a working day for everyone switching to Connect (#27)\r\n- Elevated control: full screen works (the app allows its own full-screen requests) (#26)\r\n- Relay test: start the mediasoup worker before the first timed request (#25)\r\n- Deploy-Gateway: a wrangler warning no longer ends the script (#24)\r\n- Webinar stream: stopping ends ffmpeg on Windows, even behind a launcher (#21)\r\n- Stream test: wait for the RTMP listener to count frames before stopping (#23)\r\n- App fonts: Chakra Petch, IBM Plex Sans, Martian Mono (#22)\r\n- Elevated control: the notice always goes on Stop; one monitor or all of them (#19)\r\n- IT Support service installed with the app; long forms side by side (#18)\r\n- Model choosers: the speech chooser and the office model, laid out to compare (#17)\r\n- Captions and live chapters, on each person's own PC (#16)\r\n- Release script: probing Java no longer stops it (#15)\r\n- Meetings written down on the office's PCs: AI minutes, Decision DNA, follow-ups, Office memory (#14)\r\n- Release script: usage comment names the Q: output folder (#13)\r\n- Release script: find the Android SDK and a JDK 21 itself, so every release has the APK; output on Q: (#12)\r\n- Remote support stage B: elevated control through the IT Support service (off by default) (#11)\r\n- Remote support stage A: unattended access, privacy screen, clipboard, dropped folders, reconnect (all off by default) (#10)\r\n- Delete your own message from where you see it; Hold only on a hub that knows it\r\n- Release notes: no stop when the last release's tag is not in this clone\r\n- Calendar expansion test allows for a busy CPU\r\n- Share-paths speed test allows for a busy CPU\r\n- Hub setup build finds electron-builder's NSIS where it really is\r\n- Webinar stream: a stopped stream stays stopped\r\n- Requests through the gateway fail when the connection closes, never hang\r\n- Hub stops cleanly while apps reconnect; tests run on Windows",
   "assets": [
     {
       "platform": "android",
-      "file": "DexterityConnect-0.1.26120416.apk",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120416/DexterityConnect-0.1.26120416.apk",
-      "size": 8141173,
-      "sha512": "tlcVwCBR8O1ZHfrIWqgZYLHG+73GlN12g07afZMgJS2dogkz+xy76Uzio3hpCe9q3HKF8f6/wyNZhBSdgAyqUg=="
+      "file": "DexterityConnect-0.1.26120417.apk",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120417/DexterityConnect-0.1.26120417.apk",
+      "size": 8143705,
+      "sha512": "f+Y3TPFMaqckDd8xgiEScybp8vjfhPI23SNULYIHATfgOe7j/wllG6pm76ctxXXKvdODAiBqL8Z+7Ix4XM4uHQ=="
     },
     {
       "platform": "win-x64",
-      "file": "DexterityConnect-Setup-0.1.26120416.exe",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120416/DexterityConnect-Setup-0.1.26120416.exe",
-      "size": 198014735,
-      "sha512": "5PDWA5wdySQP2AnvCu4KIp85T/YlNTykgbxH5I3CsN+hICJoHDzgyW0QZ7tD8N2JeVQBOE0o3Lx7D3Pf8RxJqA=="
+      "file": "DexterityConnect-Setup-0.1.26120417.exe",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120417/DexterityConnect-Setup-0.1.26120417.exe",
+      "size": 198023278,
+      "sha512": "+dHvoBsYmok/1A31pFtI+KC/vTdq9DtOIYHKjCVY7ttzPNKl2CyFm+pcdr8/Popcc+zzSYQVM9By4MqWaFQIAA=="
     },
     {
       "platform": "hub-win-x64",
-      "file": "DexterityConnectHub-Setup-0.1.26120416.exe",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120416/DexterityConnectHub-Setup-0.1.26120416.exe",
-      "size": 51645001,
-      "sha512": "tlhIeiPR3YPso2p+oAFaemXHW68b+ZxjRZe2LKbQbYGW3cAL7P/KjC6956cXbJFX9p0FcJPy0/pDQjLkVhp42Q=="
+      "file": "DexterityConnectHub-Setup-0.1.26120417.exe",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120417/DexterityConnectHub-Setup-0.1.26120417.exe",
+      "size": 51640472,
+      "sha512": "4TljkDoTHBW++GuzJ6wuRsI4g+ZXCu0Tu2cL0T3pKS0DS5LxTVA9Q8Td0nDWEXcDq2/hOOC5L6OkomeUnFdDpg=="
     }
   ]
 }
