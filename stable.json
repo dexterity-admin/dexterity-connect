@@ -1,44 +1,30 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.1.26120916",
-  "releasedAt": "2026-12-09T10:58:43.741Z",
-  "notes": "- Browser guests: the same tiles as the app (background, speaker's highlighter, hold) (#48)\r\n- Meeting speech: unsure lines are not written; a task with a date is an action point (#47)\r\n- Join from a browser with no app; a guest's position (#46)\r\n- Tiles: background with the camera off, a highlighter for the speaker, hold in hidden line (#45)\r\n- A Direct call can become a meeting that is written down (#44)\r\n- Speech: a phrase the model repeats three or more times is written once (#43)\r\n- End-to-end scripts find a decision draft by its statement (#42)\r\n- Backup test: the next try is within the hour, whatever the time of day (#41)\r\n- Meetings are written down in the installed app; minutes and decisions hold end to end (#40)\r\n- Phone parity: Android polish pass, iPhone/browser links and search index keys (#39)\r\n- A newer revision in this folder, on share-path cards (C2) (#38)\r\n- Day sheets into Dexterity One's daily log (I2) (#37)\r\n- macOS installers for every release, built by GitHub (#36)\r\n- Tool notices for Dexterity One: email recipients, grouped cards, mutes (#35)\r\n- Follow Windows focus: No interruptions while Focus assist is on (#34)\r\n- Your tile menu as one wide panel; Preferences indexed in two columns (#31)\r\n- Reply from a Windows message notification, and Mark read (#33)\r\n- Invite a guest from a Space: its creator or moderators, when the office allows it (#32)\r\n- Send to Dexterity Connect from Explorer (#30)\r\n- Help desk: no wrapped refs, times or counts; stamps clear of dates (#29)\r\n- Waiting on: questions tracked until someone answers (#28)\r\n- Nib's first week: one card a working day for everyone switching to Connect (#27)\r\n- Elevated control: full screen works (the app allows its own full-screen requests) (#26)\r\n- Relay test: start the mediasoup worker before the first timed request (#25)\r\n- Deploy-Gateway: a wrangler warning no longer ends the script (#24)\r\n- Webinar stream: stopping ends ffmpeg on Windows, even behind a launcher (#21)\r\n- Stream test: wait for the RTMP listener to count frames before stopping (#23)\r\n- App fonts: Chakra Petch, IBM Plex Sans, Martian Mono (#22)\r\n- Elevated control: the notice always goes on Stop; one monitor or all of them (#19)\r\n- IT Support service installed with the app; long forms side by side (#18)",
+  "version": "0.1.26120918",
+  "releasedAt": "2026-12-09T13:46:47.635Z",
+  "notes": "- Space kinds: groups, project groups and meeting chats told apart everywhere (#50)\r\n- Browser guests: the same tiles as the app (background, speaker's highlighter, hold) (#48)\r\n- Meeting speech: unsure lines are not written; a task with a date is an action point (#47)\r\n- Join from a browser with no app; a guest's position (#46)\r\n- Tiles: background with the camera off, a highlighter for the speaker, hold in hidden line (#45)\r\n- A Direct call can become a meeting that is written down (#44)\r\n- Speech: a phrase the model repeats three or more times is written once (#43)\r\n- End-to-end scripts find a decision draft by its statement (#42)\r\n- Backup test: the next try is within the hour, whatever the time of day (#41)\r\n- Meetings are written down in the installed app; minutes and decisions hold end to end (#40)\r\n- Phone parity: Android polish pass, iPhone/browser links and search index keys (#39)\r\n- A newer revision in this folder, on share-path cards (C2) (#38)\r\n- Day sheets into Dexterity One's daily log (I2) (#37)\r\n- macOS installers for every release, built by GitHub (#36)\r\n- Tool notices for Dexterity One: email recipients, grouped cards, mutes (#35)\r\n- Follow Windows focus: No interruptions while Focus assist is on (#34)\r\n- Your tile menu as one wide panel; Preferences indexed in two columns (#31)\r\n- Reply from a Windows message notification, and Mark read (#33)\r\n- Invite a guest from a Space: its creator or moderators, when the office allows it (#32)\r\n- Send to Dexterity Connect from Explorer (#30)\r\n- Help desk: no wrapped refs, times or counts; stamps clear of dates (#29)\r\n- Waiting on: questions tracked until someone answers (#28)\r\n- Nib's first week: one card a working day for everyone switching to Connect (#27)\r\n- Elevated control: full screen works (the app allows its own full-screen requests) (#26)\r\n- Relay test: start the mediasoup worker before the first timed request (#25)\r\n- Deploy-Gateway: a wrangler warning no longer ends the script (#24)\r\n- Webinar stream: stopping ends ffmpeg on Windows, even behind a launcher (#21)\r\n- Stream test: wait for the RTMP listener to count frames before stopping (#23)\r\n- App fonts: Chakra Petch, IBM Plex Sans, Martian Mono (#22)\r\n- Elevated control: the notice always goes on Stop; one monitor or all of them (#19)",
   "assets": [
     {
       "platform": "android",
-      "file": "DexterityConnect-0.1.26120916.apk",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120916/DexterityConnect-0.1.26120916.apk",
-      "size": 8158118,
-      "sha512": "WjI3sa4J8EldvXKavCOaGoGK9ZybnfA1P1rG7/An4M+awXOTwrGSZS0BseAPZ5V8cUUYu4VnscpimWeEgaybyA=="
+      "file": "DexterityConnect-0.1.26120918.apk",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120918/DexterityConnect-0.1.26120918.apk",
+      "size": 8161446,
+      "sha512": "BO7FEcKNe+QQSsheL25hXe8Bvmo1EelJ0B/mYGuQn/bOOl48nm7JABXCiOkIhUgK/Fvgl85Hqnd6GNAvIVwGew=="
     },
     {
       "platform": "win-x64",
-      "file": "DexterityConnect-Setup-0.1.26120916.exe",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120916/DexterityConnect-Setup-0.1.26120916.exe",
-      "size": 198031102,
-      "sha512": "ABfoIkQjUSS5xnlNQ55AKg4FnLOtQdQcq2/+47KsP992UF/eKbMmUrqVqAsPSUXicIkVVi4eBPciCSmGEIFqBw=="
+      "file": "DexterityConnect-Setup-0.1.26120918.exe",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120918/DexterityConnect-Setup-0.1.26120918.exe",
+      "size": 198029013,
+      "sha512": "4XGgbywuzQPYyIUxde3KXUuLyaYNN+PPzQu2yrANSDDsMp2tD3QTZyLcYSxQ4FYyvB6lwrfbXNbFFV5qWrAAJw=="
     },
     {
       "platform": "hub-win-x64",
-      "file": "DexterityConnectHub-Setup-0.1.26120916.exe",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120916/DexterityConnectHub-Setup-0.1.26120916.exe",
-      "size": 51675466,
-      "sha512": "7aMbUMiNgWBmHlPXN3yA6ZW/dfjsmL24piM9fTdOEQ+xorjmk8EaGMBXy3+pWMSvn6ctZf5cQIgZVyfKl1tiOw=="
-    },
-    {
-      "platform": "mac-arm64",
-      "file": "DexterityConnect-0.1.26120916-mac-arm64.dmg",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120916/DexterityConnect-0.1.26120916-mac-arm64.dmg",
-      "size": 226336635,
-      "sha512": "qPnuIjeXYXlVtEVTJv+qhPfMktfb/Z4E/dZrvlBsOsC4Ti8E4UA5zkJegcSS94KvDh18DMj+2hqyMJzXyRy68w=="
-    },
-    {
-      "platform": "mac-x64",
-      "file": "DexterityConnect-0.1.26120916-mac-x64.dmg",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120916/DexterityConnect-0.1.26120916-mac-x64.dmg",
-      "size": 205052087,
-      "sha512": "BjPmkn1myAGL+BQlSIB7XNiGkuLDGNPgiuomHHNt9gcuB1K+rbIrX2XJHU3B1H9fn7VJJIuQA6SP1Dte8WFBiQ=="
+      "file": "DexterityConnectHub-Setup-0.1.26120918.exe",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26120918/DexterityConnectHub-Setup-0.1.26120918.exe",
+      "size": 51667625,
+      "sha512": "ozSIEA6ZBhd3+acmD4bWXPKpPkY/RAfpWTqAO20cTVnQ1N3E8bmwZaLlJ2fWUEmzpGyIhQWQhYuRAk83f1t43g=="
     }
   ]
 }
