@@ -25,6 +25,20 @@
       "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26121117/DexterityConnectHub-Setup-0.1.26121117.exe",
       "size": 53856615,
       "sha512": "XSRfhUmaNvHhUUB7xBh1PSghoHJmy9u2dskQJBAucSBMA5Yh2RzQmM7wDxSPrK7P7cPGBG+WJra4Ks/1FEycvQ=="
+    },
+    {
+      "platform": "mac-arm64",
+      "file": "DexterityConnect-0.1.26121117-mac-arm64.dmg",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26121117/DexterityConnect-0.1.26121117-mac-arm64.dmg",
+      "size": 228601428,
+      "sha512": "oTd/1rxqOA9F9C4/mn+JfEo6Aru4O/n6t45CZk1ZbhO5bWbWxfNQtzB2UdHLxciKx5HAY72+W5wG9UCOsr10kg=="
+    },
+    {
+      "platform": "mac-x64",
+      "file": "DexterityConnect-0.1.26121117-mac-x64.dmg",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26121117/DexterityConnect-0.1.26121117-mac-x64.dmg",
+      "size": 207256757,
+      "sha512": "SiqdYDOHZw3U4cU2gAWnJqXWy0ELqbuf8waghRk1zXFDSVr7tkC1q6UJyhHHdjzSnh7zQw2LMp18DZi3Pc0Ugw=="
     }
   ]
 }
