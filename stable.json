@@ -1,44 +1,30 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.1.26121117",
-  "releasedAt": "2026-12-11T12:45:49.610Z",
-  "notes": "- Speech: Cohere Transcribe 2 Nano becomes the model PCs take from the hub\r\n- Guests join in the browser only; avatar rings no longer clipped in people lists (#63)\r\n- Guest browser link: the invite survives a dropped first try and a reload (#62)\r\n- Invite a guest from a group: the form opens on top, Escape closes only it (#61)\r\n- After-release checks: three layout bugs found by the walks; walks brought up to date (#60)\r\n- PDF viewer follow-ups: mark-up and font tests, first page without waiting, fallbacks tested (#59)\r\n- Follow-ups: Dexterity One requests asked once; guest powers and endings tightened (#58)\r\n- Guests from anywhere: invite codes through the gateway, in a browser or the app (#20)\r\n- Side-track replies count as unread; attention leftovers from #55 (#56)\r\n- Own controls everywhere: confirm dialogs, toggles, tooltip and scroll bars (#57)\r\n- PDF viewer: fast on dense drawings, a page is never blank (#54)\r\n- Nib reads Dexterity One: attendance asks, leave and permission requests, tasks and the running timer (#52)\r\n- Notifications: no blank toasts, and not missing a message once the toast has gone (#55)\r\n- Automations: every run shows on its message; honest title block; rules that cannot work are not saved (#53)\r\n- Indic Transcribe Flex: Indian English, Hindi and Tamil speech, fetched from the office hub (#51)\r\n- Browser guests: an optional Company beside the name and position (#49)\r\n- Space kinds: groups, project groups and meeting chats told apart everywhere (#50)\r\n- Browser guests: the same tiles as the app (background, speaker's highlighter, hold) (#48)\r\n- Meeting speech: unsure lines are not written; a task with a date is an action point (#47)\r\n- Join from a browser with no app; a guest's position (#46)\r\n- Tiles: background with the camera off, a highlighter for the speaker, hold in hidden line (#45)\r\n- A Direct call can become a meeting that is written down (#44)\r\n- Speech: a phrase the model repeats three or more times is written once (#43)\r\n- End-to-end scripts find a decision draft by its statement (#42)\r\n- Backup test: the next try is within the hour, whatever the time of day (#41)\r\n- Meetings are written down in the installed app; minutes and decisions hold end to end (#40)\r\n- Phone parity: Android polish pass, iPhone/browser links and search index keys (#39)\r\n- A newer revision in this folder, on share-path cards (C2) (#38)\r\n- Day sheets into Dexterity One's daily log (I2) (#37)\r\n- macOS installers for every release, built by GitHub (#36)",
+  "version": "0.1.26121119",
+  "releasedAt": "2026-12-11T14:00:43.334Z",
+  "notes": "- Speech: load the ONNX runtime with require, so Nano and Flex load in the installed app\r\n- Speech: Cohere Transcribe 2 Nano becomes the model PCs take from the hub\r\n- Guests join in the browser only; avatar rings no longer clipped in people lists (#63)\r\n- Guest browser link: the invite survives a dropped first try and a reload (#62)\r\n- Invite a guest from a group: the form opens on top, Escape closes only it (#61)\r\n- After-release checks: three layout bugs found by the walks; walks brought up to date (#60)\r\n- PDF viewer follow-ups: mark-up and font tests, first page without waiting, fallbacks tested (#59)\r\n- Follow-ups: Dexterity One requests asked once; guest powers and endings tightened (#58)\r\n- Guests from anywhere: invite codes through the gateway, in a browser or the app (#20)\r\n- Side-track replies count as unread; attention leftovers from #55 (#56)\r\n- Own controls everywhere: confirm dialogs, toggles, tooltip and scroll bars (#57)\r\n- PDF viewer: fast on dense drawings, a page is never blank (#54)\r\n- Nib reads Dexterity One: attendance asks, leave and permission requests, tasks and the running timer (#52)\r\n- Notifications: no blank toasts, and not missing a message once the toast has gone (#55)\r\n- Automations: every run shows on its message; honest title block; rules that cannot work are not saved (#53)\r\n- Indic Transcribe Flex: Indian English, Hindi and Tamil speech, fetched from the office hub (#51)\r\n- Browser guests: an optional Company beside the name and position (#49)\r\n- Space kinds: groups, project groups and meeting chats told apart everywhere (#50)\r\n- Browser guests: the same tiles as the app (background, speaker's highlighter, hold) (#48)\r\n- Meeting speech: unsure lines are not written; a task with a date is an action point (#47)\r\n- Join from a browser with no app; a guest's position (#46)\r\n- Tiles: background with the camera off, a highlighter for the speaker, hold in hidden line (#45)\r\n- A Direct call can become a meeting that is written down (#44)\r\n- Speech: a phrase the model repeats three or more times is written once (#43)\r\n- End-to-end scripts find a decision draft by its statement (#42)\r\n- Backup test: the next try is within the hour, whatever the time of day (#41)\r\n- Meetings are written down in the installed app; minutes and decisions hold end to end (#40)\r\n- Phone parity: Android polish pass, iPhone/browser links and search index keys (#39)\r\n- A newer revision in this folder, on share-path cards (C2) (#38)\r\n- Day sheets into Dexterity One's daily log (I2) (#37)",
   "assets": [
     {
       "platform": "android",
-      "file": "DexterityConnect-0.1.26121117.apk",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26121117/DexterityConnect-0.1.26121117.apk",
+      "file": "DexterityConnect-0.1.26121119.apk",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26121119/DexterityConnect-0.1.26121119.apk",
       "size": 10384257,
-      "sha512": "TnuohLZkahTEem8lWlXEd/1GlS9rVlt2+Jk0hr8j2NJZPBt7NqnsN0sZysqav2Ij0UcAees9anKC8imH9otMbQ=="
+      "sha512": "1EuZWOR6vbz5Hdc09t0o66ABr9jXAatGVeJPPyeSq0MnReBbPom3uLk6FvCnZArYrfLpQPX8Yx4kVcO//UT62g=="
     },
     {
       "platform": "win-x64",
-      "file": "DexterityConnect-Setup-0.1.26121117.exe",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26121117/DexterityConnect-Setup-0.1.26121117.exe",
-      "size": 199413655,
-      "sha512": "3PJLxYRTfWngMxDdykje78C7XgPsmu+BOQQX8+bNZLG77Pp0I9DDuv5A2S9bEUdBMD5CDonYxqKQFyARXM94IA=="
+      "file": "DexterityConnect-Setup-0.1.26121119.exe",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26121119/DexterityConnect-Setup-0.1.26121119.exe",
+      "size": 199415355,
+      "sha512": "vS9ynmH3nZHPIV3AfPizI1tpUE1dqZQnJA8e3m63wHZfoB8eIYGEZ9HIbKOD3ibSMkjJDyPpz/od33bb6EL42w=="
     },
     {
       "platform": "hub-win-x64",
-      "file": "DexterityConnectHub-Setup-0.1.26121117.exe",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26121117/DexterityConnectHub-Setup-0.1.26121117.exe",
-      "size": 53856615,
-      "sha512": "XSRfhUmaNvHhUUB7xBh1PSghoHJmy9u2dskQJBAucSBMA5Yh2RzQmM7wDxSPrK7P7cPGBG+WJra4Ks/1FEycvQ=="
-    },
-    {
-      "platform": "mac-arm64",
-      "file": "DexterityConnect-0.1.26121117-mac-arm64.dmg",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26121117/DexterityConnect-0.1.26121117-mac-arm64.dmg",
-      "size": 228601428,
-      "sha512": "oTd/1rxqOA9F9C4/mn+JfEo6Aru4O/n6t45CZk1ZbhO5bWbWxfNQtzB2UdHLxciKx5HAY72+W5wG9UCOsr10kg=="
-    },
-    {
-      "platform": "mac-x64",
-      "file": "DexterityConnect-0.1.26121117-mac-x64.dmg",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26121117/DexterityConnect-0.1.26121117-mac-x64.dmg",
-      "size": 207256757,
-      "sha512": "SiqdYDOHZw3U4cU2gAWnJqXWy0ELqbuf8waghRk1zXFDSVr7tkC1q6UJyhHHdjzSnh7zQw2LMp18DZi3Pc0Ugw=="
+      "file": "DexterityConnectHub-Setup-0.1.26121119.exe",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26121119/DexterityConnectHub-Setup-0.1.26121119.exe",
+      "size": 53845630,
+      "sha512": "b0rLKTrc5c1Sng97dwrgv37+QZUekwf0OuZG7chv2EwvsB/v5HWbMDNKuJi1oFP9ASAAPoOjk4EQaZ5HbY7o1Q=="
     }
   ]
 }
