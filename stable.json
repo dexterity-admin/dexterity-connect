@@ -1,46 +1,31 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.1.26122212",
-  "releasedAt": "2026-12-22T07:23:27.397Z",
-  "notes": "- Control room: the minutes model shows its own state, not the one chosen before\r\n- Minutes: every model runs on four threads at low priority, keeping no old prompts\r\n- Minutes: an updated hub goes on with the model it has until an administrator chooses Gemma\r\n- Gateway: a connection closed during its handshake stays closed\r\n- Setup: put the backslash in the commands themselves; NSIS drops it from $INSTDIR\r\n- App update test: run the setups the way an office PC does, and check that it does\r\n- Setup: updating the app no longer stops the office hub on the same PC\r\n- Updates: start the setup in the form the check on started programs knows\r\n- Updates: a downloaded update goes in at the next start; the Control room shows each device's app version\r\n- Release script: a passphrase on the update signing key is optional\r\n- Speech, minutes: a close call costs little more; a name one letter off is still its owner\r\n- Minutes: Hindi and Tamil weekdays, dates and \"I will\" count as said; cited line numbers leave the text\r\n- Speech: Indian English is no longer written half in Hindi letters, nor Hindi in Japanese ones\r\n- Speech: Nano writes Detect as English, so Hindi no longer comes out in Japanese or Chinese letters\r\n- Update signing key: a passphrase, typed at each release\r\n- Guests of two companies left alone: no notes, whiteboards, pointers or running call either\r\n- Guests: no one-to-one, group chat or call with a guest of another company\r\n- Launch audit fixes: hub crash, guest privacy, signed updates, file opening\r\n- e2e: packaged test apps do not download updates (a newer release ran its setup on close: a UAC prompt, and the test hung)\r\n- Office model: measured settings for whole meetings; a wrong line number never drops an item\r\n- Groups on par: alert levels, @everyone and pin rules, templates and copies, links bar, project helper, join requests, Control room Groups, quiet-group nudge (#67)\r\n- Speech model dialog: columns and buttons fit, nothing overlaps or spills over (#66)\r\n- Office model: listen along during the meeting; one whole-meeting answer and a check pass\r\n- Office model: Gemma 4 26B-A4B with its MTP head; models folder; Hindi and Tamil in the minutes' checks\r\n- Speech: load the ONNX runtime with require, so Nano and Flex load in the installed app\r\n- Speech: Cohere Transcribe 2 Nano becomes the model PCs take from the hub\r\n- Guests join in the browser only; avatar rings no longer clipped in people lists (#63)\r\n- Guest browser link: the invite survives a dropped first try and a reload (#62)\r\n- Invite a guest from a group: the form opens on top, Escape closes only it (#61)\r\n- After-release checks: three layout bugs found by the walks; walks brought up to date (#60)",
-  "mandatory": false,
+  "version": "0.1.26122214",
+  "releasedAt": "2026-12-22T09:00:23.507Z",
+  "notes": "- Model PC: the Control room path in a comment stays on one line\r\n- Test: the Control room screen test runs on a packaged app, which brings its own engine\r\n- Test: the Control room moves the models to this PC and back, in the real app\r\n- Minutes: the models can run on an office PC instead of the hub's\r\n- Control room: the minutes model shows its own state, not the one chosen before\r\n- Minutes: every model runs on four threads at low priority, keeping no old prompts\r\n- Minutes: an updated hub goes on with the model it has until an administrator chooses Gemma\r\n- Gateway: a connection closed during its handshake stays closed\r\n- Setup: put the backslash in the commands themselves; NSIS drops it from $INSTDIR\r\n- App update test: run the setups the way an office PC does, and check that it does\r\n- Setup: updating the app no longer stops the office hub on the same PC\r\n- Updates: start the setup in the form the check on started programs knows\r\n- Updates: a downloaded update goes in at the next start; the Control room shows each device's app version\r\n- Release script: a passphrase on the update signing key is optional\r\n- Speech, minutes: a close call costs little more; a name one letter off is still its owner\r\n- Minutes: Hindi and Tamil weekdays, dates and \"I will\" count as said; cited line numbers leave the text\r\n- Speech: Indian English is no longer written half in Hindi letters, nor Hindi in Japanese ones\r\n- Speech: Nano writes Detect as English, so Hindi no longer comes out in Japanese or Chinese letters\r\n- Update signing key: a passphrase, typed at each release\r\n- Guests of two companies left alone: no notes, whiteboards, pointers or running call either\r\n- Guests: no one-to-one, group chat or call with a guest of another company\r\n- Launch audit fixes: hub crash, guest privacy, signed updates, file opening\r\n- e2e: packaged test apps do not download updates (a newer release ran its setup on close: a UAC prompt, and the test hung)\r\n- Office model: measured settings for whole meetings; a wrong line number never drops an item\r\n- Groups on par: alert levels, @everyone and pin rules, templates and copies, links bar, project helper, join requests, Control room Groups, quiet-group nudge (#67)\r\n- Speech model dialog: columns and buttons fit, nothing overlaps or spills over (#66)\r\n- Office model: listen along during the meeting; one whole-meeting answer and a check pass\r\n- Office model: Gemma 4 26B-A4B with its MTP head; models folder; Hindi and Tamil in the minutes' checks\r\n- Speech: load the ONNX runtime with require, so Nano and Flex load in the installed app\r\n- Speech: Cohere Transcribe 2 Nano becomes the model PCs take from the hub",
   "assets": [
     {
       "platform": "android",
-      "file": "DexterityConnect-0.1.26122212.apk",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26122212/DexterityConnect-0.1.26122212.apk",
-      "size": 10402077,
-      "sha512": "mPMA60UGYz7WOyayId60phuKG4lTTHYGyKvgjGwjRhpmundEA9GKvVbmQoXmMoPK8sUIMJ7n1wv2U3VF4trJww=="
+      "file": "DexterityConnect-0.1.26122214.apk",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26122214/DexterityConnect-0.1.26122214.apk",
+      "size": 10402141,
+      "sha512": "EayHSIzP4+FPZrjJFmXw6op/GpofpwxodhKnGUI+9tEZ7yahIzKLasA/EmmGNyHvz6Xz7TLINaUo00ZAFFZ1CA=="
     },
     {
       "platform": "win-x64",
-      "file": "DexterityConnect-Setup-0.1.26122212.exe",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26122212/DexterityConnect-Setup-0.1.26122212.exe",
-      "size": 199422886,
-      "sha512": "HMxfr5iQsh+Qas4CCDitG9iQ4HU8/8KCTDkyBorldr75AyYFoCwnh5qpuEuhHKTA1dTpyzrpi8/0b50d0TljTg=="
+      "file": "DexterityConnect-Setup-0.1.26122214.exe",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26122214/DexterityConnect-Setup-0.1.26122214.exe",
+      "size": 209087020,
+      "sha512": "IAslWBFyrTNIKIxzZMJ+hBn00vhmZHsRYN6shInNxrVLWbDUkCDBzBSB4hvDt9fZpRdS2dnqisAE3PrFCFT1Tw=="
     },
     {
       "platform": "hub-win-x64",
-      "file": "DexterityConnectHub-Setup-0.1.26122212.exe",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26122212/DexterityConnectHub-Setup-0.1.26122212.exe",
-      "size": 53890951,
-      "sha512": "d0GKxKRbZ3dL4FZ6D0CBKacU5q8scIOgns2PmfzzpNvo8IdjQylJ5djTVeqpodfJgJosh1ozisqiSrODTXaujg=="
-    },
-    {
-      "platform": "mac-arm64",
-      "file": "DexterityConnect-0.1.26122212-mac-arm64.dmg",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26122212/DexterityConnect-0.1.26122212-mac-arm64.dmg",
-      "size": 228610489,
-      "sha512": "zsggGYk9/OuqRIXJSpnlAgu3AgXKUfXbCUwvdhri4UxbnCIQMPR0kafXd3Y5opC0JU/nXiw9PUq02aDBdeXL3g=="
-    },
-    {
-      "platform": "mac-x64",
-      "file": "DexterityConnect-0.1.26122212-mac-x64.dmg",
-      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26122212/DexterityConnect-0.1.26122212-mac-x64.dmg",
-      "size": 207295296,
-      "sha512": "PStdKtr717jzxWVsega0W9K8rN4rDX7IXrFezzHpnIiayDr7Lzn8OHGPgZYye2ijhaJ1bpoJzovqS2njKkQUvw=="
+      "file": "DexterityConnectHub-Setup-0.1.26122214.exe",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26122214/DexterityConnectHub-Setup-0.1.26122214.exe",
+      "size": 53914743,
+      "sha512": "QCdf8wbE7BcPoTnBtz0IleaLt9KrEMaS5FMcTmM94r71uMxYLTxONfazJ3iQ9dotxXUYGs8KCHQeLstAQz9xhQ=="
     }
   ],
-  "signature": "Os7tQUj5x0OcXmVsXXzJLgY1x3+DyIxMP5NSQRme6yQq1PXMmqJ7NiQj1S3l1qT4jguqcBn4i3WFMlGYs6hbCA=="
+  "signature": "b2ulaEQnu8B8qt70Ruh6jmZlZ8+1ZeauBwALidCktvtoE2Tljkoq2XfwhszBUkHilD2klX6GdjeYUcaMyOb4AA=="
 }
