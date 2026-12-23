@@ -4,6 +4,7 @@
   "version": "0.1.26122220",
   "releasedAt": "2026-12-22T15:20:06.827Z",
   "notes": "- Docs: the gateway cannot read the VPN's enrolment code any more\r\n- Outside the office: PCs can reach Dexterity VPN's coordinator through the gateway\r\n- Model PC: the Control room path in a comment stays on one line\r\n- Test: the Control room screen test runs on a packaged app, which brings its own engine\r\n- Test: the Control room moves the models to this PC and back, in the real app\r\n- Minutes: the models can run on an office PC instead of the hub's\r\n- Control room: the minutes model shows its own state, not the one chosen before\r\n- Minutes: every model runs on four threads at low priority, keeping no old prompts\r\n- Minutes: an updated hub goes on with the model it has until an administrator chooses Gemma\r\n- Gateway: a connection closed during its handshake stays closed\r\n- Setup: put the backslash in the commands themselves; NSIS drops it from $INSTDIR\r\n- App update test: run the setups the way an office PC does, and check that it does\r\n- Setup: updating the app no longer stops the office hub on the same PC\r\n- Updates: start the setup in the form the check on started programs knows\r\n- Updates: a downloaded update goes in at the next start; the Control room shows each device's app version\r\n- Release script: a passphrase on the update signing key is optional\r\n- Speech, minutes: a close call costs little more; a name one letter off is still its owner\r\n- Minutes: Hindi and Tamil weekdays, dates and \"I will\" count as said; cited line numbers leave the text\r\n- Speech: Indian English is no longer written half in Hindi letters, nor Hindi in Japanese ones\r\n- Speech: Nano writes Detect as English, so Hindi no longer comes out in Japanese or Chinese letters\r\n- Update signing key: a passphrase, typed at each release\r\n- Guests of two companies left alone: no notes, whiteboards, pointers or running call either\r\n- Guests: no one-to-one, group chat or call with a guest of another company\r\n- Launch audit fixes: hub crash, guest privacy, signed updates, file opening\r\n- e2e: packaged test apps do not download updates (a newer release ran its setup on close: a UAC prompt, and the test hung)\r\n- Office model: measured settings for whole meetings; a wrong line number never drops an item\r\n- Groups on par: alert levels, @everyone and pin rules, templates and copies, links bar, project helper, join requests, Control room Groups, quiet-group nudge (#67)\r\n- Speech model dialog: columns and buttons fit, nothing overlaps or spills over (#66)\r\n- Office model: listen along during the meeting; one whole-meeting answer and a check pass\r\n- Office model: Gemma 4 26B-A4B with its MTP head; models folder; Hindi and Tamil in the minutes' checks",
+  "mandatory": false,
   "assets": [
     {
       "platform": "android",
@@ -25,7 +26,21 @@
       "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26122220/DexterityConnectHub-Setup-0.1.26122220.exe",
       "size": 53902345,
       "sha512": "30ZRv2z+VblrLtLDvHh3+e/tKG+ZH00AyFa9YOyxLXwC5KZUcMtUbvF4voDDwp40NBHsTQiPKqX+G4A+CGFDnQ=="
+    },
+    {
+      "platform": "mac-arm64",
+      "file": "DexterityConnect-0.1.26122220-mac-arm64.dmg",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26122220/DexterityConnect-0.1.26122220-mac-arm64.dmg",
+      "size": 228617919,
+      "sha512": "44u4HriGqGijf2gPmOpuGUL/WlJxwAAuN+aDnUKlgcyI9eu4xka7wAIAM714tLOB7c72EGdXsxMWtu69qE4F6w=="
+    },
+    {
+      "platform": "mac-x64",
+      "file": "DexterityConnect-0.1.26122220-mac-x64.dmg",
+      "url": "https://github.com/dexterity-admin/dexterity-connect/releases/download/v0.1.26122220/DexterityConnect-0.1.26122220-mac-x64.dmg",
+      "size": 207294347,
+      "sha512": "FEz/OWmmyMUdHe2yccirarBG+l571pD1+Nk2LKW2coH872sOFdTOz69YAoiDVuZE0Jf66KcodH60m4URrRvHvg=="
     }
   ],
-  "signature": "gPYcWDEsxrtpT/Gx6LvAn8TqmGv0zpUHpPIr8mZ2mrhctoYqRleHFjoeIE/+boWAYXEj0R1JJlRnsT5zYNEVBg=="
+  "signature": "6pIqQzCzczgs2nukOyEjB55ZWNe4XVbIJUhymQXUAmSsOm7nIsqqAv0323vJ56xv3jMjeKz6WQGBp0+Q3p5mBQ=="
 }
